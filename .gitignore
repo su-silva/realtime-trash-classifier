@@ -5,9 +5,6 @@
 __pycache__/
 *.pyc
 
-# Jupyter
-.ipynb_checkpoints/
-
 # VS Code
 .vscode/
 
@@ -18,11 +15,6 @@ models/*.h5
 # Checkpoints
 checkpoints/
 logs/
-
-# Dataset descargado
-data/train/
-data/val/
-data/test/
 
 # Sistema
 .DS_Store
