@@ -1,0 +1,29 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Modelos entrenados
+models/*.keras
+models/*.h5
+
+# Checkpoints
+checkpoints/
+logs/
+
+# Dataset descargado
+data/train/
+data/val/
+data/test/
+
+# Sistema
+.DS_Store
+Thumbs.db
