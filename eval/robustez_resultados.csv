@@ -1,0 +1,14 @@
+perturbacion,nivel,accuracy
+ninguna,0.0,0.875
+ruido,0.05,0.78125
+ruido,0.1,0.703125
+ruido,0.2,0.6015625
+blur,3.0,0.890625
+blur,5.0,0.859375
+blur,7.0,0.78125
+brillo,0.5,0.8203125
+brillo,1.5,0.8359375
+brillo,2.0,0.75
+rotacion,10.0,0.8828125
+rotacion,20.0,0.859375
+rotacion,30.0,0.875
