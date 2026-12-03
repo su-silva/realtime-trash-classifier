@@ -8,9 +8,8 @@ Está dirigido a personas que quieran explorar o probar una herramienta de apoyo
 
 ## Integrantes
 
-- Susana Silva Hernández (autora identificada en el historial del repositorio).
+- Susana Silva Hernández 216583731
 
-Si el proyecto tiene más integrantes, agréguelos aquí con sus contribuciones.
 
 ## Conjunto de datos
 
