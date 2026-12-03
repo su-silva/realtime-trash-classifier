@@ -79,7 +79,8 @@ Pendiente: no se encontró un enlace a un video de respaldo en el repositorio. A
 
 ## Uso de IA generativa y créditos
 
-Se utilizó un asistente de IA generativa como apoyo para redactar y organizar este README. El contenido técnico se contrastó con los archivos del repositorio; la IA no entrenó ni evaluó el modelo.
+Se utilizó un asistente de IA generativa como apoyo para redactar y organizar este README. 
+El contenido técnico se contrastó con los archivos del repositorio; la IA no entrenó ni evaluó el modelo.
 
 Créditos:
 
