@@ -2,7 +2,7 @@
 
 1. **Clonar el repositorio y entrar al directorio:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/su-silva/realtime-trash-classifier.git
    cd realtime-trash-classifier
    ```
 
