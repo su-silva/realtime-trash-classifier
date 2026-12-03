@@ -11,6 +11,12 @@ __pycache__/
 # Gradio
 .gradio/
 
+# Fotografias capturadas localmente
+datos_propios/**/*.jpg
+datos_propios/**/*.jpeg
+datos_propios/**/*.png
+datos_propios/**/*.webp
+
 # Modelos entrenados
 models/*.keras
 models/*.h5
